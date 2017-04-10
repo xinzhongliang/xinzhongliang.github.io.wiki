@@ -1,7 +1,7 @@
 
 ## Rails 101 seed档:20个groups各30个posts
 Rails 101 练习时使用的seed档。
-把下列内容放进seeds.rb文档里就可以里。
+把下列内容放进seeds.rb文档里。
 
 ```
 puts 'Hello World!'

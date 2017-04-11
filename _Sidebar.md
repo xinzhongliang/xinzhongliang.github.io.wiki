@@ -8,4 +8,4 @@
 
 [Rails 101 seed档](https://github.com/xinzhongliang/xinzhongliang.github.io/wiki/Rails-101-seed%E6%A1%A3)
 
-[fff](https://github.com/xinzhongliang/xinzhongliang.github.io/wiki/My-Atom:-package-list)
+[My Atom: package list](https://github.com/xinzhongliang/xinzhongliang.github.io/wiki/My-Atom:-package-list)

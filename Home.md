@@ -14,3 +14,5 @@ Welcome to the xinzhongliang.github.io wiki!
 [My Atom: package list](https://github.com/xinzhongliang/xinzhongliang.github.io/wiki/My-Atom:-package-list)
 
 [全棧营在：使用SourceTree管理進度(做錯重來)](https://github.com/penguinjing/fullstack-course/wiki/%E4%BD%BF%E7%94%A8SourceTree%E7%AE%A1%E7%90%86%E9%80%B2%E5%BA%A6(%E5%81%9A%E9%8C%AF%E9%87%8D%E4%BE%86))
+
+[撰寫 seed.rb 檔(自動產生資料庫數據)及rake db:reset](https://github.com/penguinjing/fullstack-course/wiki/%E6%92%B0%E5%AF%AB-seed.rb-%E6%AA%94(%E8%87%AA%E5%8B%95%E7%94%A2%E7%94%9F%E8%B3%87%E6%96%99%E5%BA%AB%E6%95%B8%E6%93%9A)%E5%8F%8Arake-db:reset)

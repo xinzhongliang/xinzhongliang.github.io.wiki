@@ -10,4 +10,4 @@
 
 [My Atom: package list](https://github.com/xinzhongliang/xinzhongliang.github.io/wiki/My-Atom:-package-list)
 
-[利用SourceTree重做一次练习的repo正确使用方法](https://github.com/penguinjing/fullstack-course/wiki/%E4%BD%BF%E7%94%A8SourceTree%E7%AE%A1%E7%90%86%E9%80%B2%E5%BA%A6(%E5%81%9A%E9%8C%AF%E9%87%8D%E4%BE%86))
+[利用SourceTree重做一次练习的方法](https://github.com/penguinjing/fullstack-course/wiki/%E4%BD%BF%E7%94%A8SourceTree%E7%AE%A1%E7%90%86%E9%80%B2%E5%BA%A6(%E5%81%9A%E9%8C%AF%E9%87%8D%E4%BE%86))

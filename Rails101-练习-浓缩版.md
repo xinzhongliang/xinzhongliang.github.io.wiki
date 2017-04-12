@@ -26,3 +26,26 @@
 3-1 建立讨论群的架构
 * 设计 Group 的 model 架构
 * 产生 groups controller
+* 建立 index action 以及 index 的 view
+* 在 routing 上挂上 groups
+
+3-2 将首页换成讨论群一览表
+* 修改 routing
+
+4-2 实作讨论群“新增”功能
+* new, create
+* show
+* edit, update, destroy
+
+4-6 限制“标题为空”的Group，不能被新增
+* 在 Group model 加入“标题限制”
+* new, update
+
+4-7 共用“表单”
+* 产生 app/views/groups/_form.html.erb (edit, new)
+* "move form to partial"
+
+4-8 将表单换为 Bootstrap 提供的版型
+* 使用 SimpleForm 简化
+
+5-2 安装 devise gem

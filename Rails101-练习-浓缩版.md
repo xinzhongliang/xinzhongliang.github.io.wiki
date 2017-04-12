@@ -17,3 +17,12 @@
 * 新增一个空的 Hello World 页面
 * 将首页指到 welcome 下的 index.html.erb 页面
 
+2-5 制作漂亮的“提示信息”
+* 将 Bootstrap 的 js 提示套件 bootstrap/alert “挂”进项目里面
+* 加入 app/helpers/flashes_helper.rb
+* 新增 app/views/common/_flashes.html.erb
+* 在 application.html.erb 内加入 flash 这个 partial
+
+3-1 建立讨论群的架构
+* 设计 Group 的 model 架构
+* 产生 groups controller

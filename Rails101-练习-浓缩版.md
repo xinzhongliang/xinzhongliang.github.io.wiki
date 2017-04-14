@@ -49,3 +49,45 @@
 * 使用 SimpleForm 简化
 
 5-2 安装 devise gem
+* 产生会员系统的必要文件
+`rails g devise:install`, `rails g devise user`
+
+5-3 让这个网站有实际“登录”、“退出”的功能
+
+5-4 让“群组”与“使用者”产生关联
+* 新增 user_id 到 group 的 table 里(增加model表格栏位的方法)
+* 连结 user 与 group 的双向关系 (一对多)
+* 在新增看板时，记录谁是群组的建立者(判断，加入)
+
+5-5 只有群组的“创始者”可以“编辑”“删除”群组资讯
+* 路人不应该可以看到“编辑”“删除”按钮
+* 路人不应该也可以“直接输入网址”去存取 edit / update / destroy action
+* 制作 find_group_and_check_permission
+* 把 find_group_and_check_permission 挂到 before_action
+* 修掉 show 里面的 Edit 按钮
+
+6-2 建立文章
+* 设计 Post 的 model 架构
+* 建立 Group / Post / User 三者间的关系
+* 建立 Post Controller
+* 设立 routing
+* 在 groups#show 新增 “发表文章”按钮
+* 实作 new / create action
+* 修改 groups_controller 中的 show action, 让文章能够显示出来
+* 限制 post 的 content 不能为空
+
+6-4 文章应该按照发表时间倒序排列
+* 修改 groups_controller
+* 使用 scope 替代直接 order
+
+6-5 加入文章分页功能
+* 安装 will_paginate ([Github: Will_paginate](https://github.com/mislav/will_paginate/wiki))
+
+7. 7-2 建立“群成员”数据表
+* 建立 GroupRelationship model
+* 设定 Group 与 User 之间的关系 ( 使用者参与的所有群）
+* 设定 Group 与 User 之间的关系 ( 群组内的所有会员 ）
+
+
+* 一个使用者可以选择“加入”、“退出”讨论群
+* 群的创始者，创群一开始就应该加在群组里

@@ -113,3 +113,11 @@
 9-2 系统内建 Helper “simple_format”的使用
 * 将 group.description 改成 simple_format(group.description) (simple_format 是 Rails 内建的 Helper，可以帮忙把 \r\n 翻译成为 \<br> )
 
+9-3 使用自定义 Helper
+* 自制 render_group_description(group)
+
+9-4 partial 还可以这样用
+* 修改 app/views/groups/index.html.erb
+* <%= render :partial => "group_item", :collection => @groups, :as => :group %>
+
+

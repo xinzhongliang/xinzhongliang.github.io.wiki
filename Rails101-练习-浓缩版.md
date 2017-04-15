@@ -87,7 +87,29 @@
 * 建立 GroupRelationship model
 * 设定 Group 与 User 之间的关系 ( 使用者参与的所有群）
 * 设定 Group 与 User 之间的关系 ( 群组内的所有会员 ）
-
-
+* 在 user model 内实作判断式“是否为群组的一分子”
 * 一个使用者可以选择“加入”、“退出”讨论群
 * 群的创始者，创群一开始就应该加在群组里
+
+7-5 实际操作“加入群组”或“退出群组”
+* 加入与退出群组必须要是登入状态下才行
+* app/controllers/groups_controller.rb
+* config/routes.rb
+* app/views/groups/show.html.erb
+
+8-2 可以看到自己参与的所有群组
+* 产生 account 的 namespace 下的 groups_controller
+* 修改 routing
+* 修改下拉选项
+* 建立 account/groups_controller.rb 下的 index action
+* 新增 “参与群组一览表”
+
+8-3 可以看到自己发表的所有文章
+* 产生 account 的 namespace 下的 posts_controller
+* 建立 account/posts_controller.rb 下的 index action
+* 修改 routing
+* 新增 “发表文章一览表”
+
+9-2 系统内建 Helper “simple_format”的使用
+* 将 group.description 改成 simple_format(group.description) (simple_format 是 Rails 内建的 Helper，可以帮忙把 \r\n 翻译成为 <br>)
+

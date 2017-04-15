@@ -111,5 +111,5 @@
 * 新增 “发表文章一览表”
 
 9-2 系统内建 Helper “simple_format”的使用
-* 将 group.description 改成 simple_format(group.description) (simple_format 是 Rails 内建的 Helper，可以帮忙把 \r\n 翻译成为 <br>)
+* 将 group.description 改成 simple_format(group.description) (simple_format 是 Rails 内建的 Helper，可以帮忙把 \r\n 翻译成为 \<br> )
 
